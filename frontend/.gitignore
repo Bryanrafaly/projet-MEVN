@@ -1,0 +1,26 @@
+# Node.js
+node_modules/
+
+# Logs
+logs
+*.log
+
+# Variables d'environnement
+.env
+backend/.env
+frontend/.env
+
+# Dépendances
+backend/node_modules/
+frontend/node_modules/
+
+# Build
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

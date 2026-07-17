@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap');
+@import './variables.css';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-corps);
+  background-color: var(--couleur-fond);
+  color: var(--couleur-encre);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-titre);
+  font-weight: 600;
+  color: var(--couleur-encre);
+}
+
+/* Boutons */
+.btn {
+  border: none;
+  border-radius: var(--rayon);
+  padding: 0.6rem 1.2rem;
+  font-family: var(--font-corps);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn-primaire {
+  background-color: var(--couleur-primaire);
+  color: var(--couleur-fond);
+}
+
+.btn-secondaire {
+  background-color: transparent;
+  color: var(--couleur-primaire);
+  border: 1px solid var(--couleur-primaire);
+}
+
+.btn-accent {
+  background-color: var(--couleur-accent);
+  color: var(--couleur-fond);
+}
+
+.btn-danger {
+  background-color: var(--couleur-alerte);
+  color: var(--couleur-fond);
+}
+
+/* Cartes */
+.carte {
+  background-color: var(--couleur-surface);
+  border: 0.5px solid var(--couleur-bordure);
+  border-radius: var(--rayon-carte);
+  padding: 1.25rem;
+}
+
+.carte-livre {
+  background-color: var(--couleur-surface);
+  border: 0.5px solid var(--couleur-bordure);
+  border-left: 3px solid var(--couleur-neutre);
+  border-radius: 0 var(--rayon) var(--rayon) 0;
+  padding: 1rem;
+  position: relative;
+  transition: box-shadow 0.15s ease;
+}
+
+.carte-livre.disponible {
+  border-left-color: var(--couleur-primaire);
+}
+
+.carte-livre.reserve {
+  border-left-color: var(--couleur-accent);
+}
+
+.carte-livre.indisponible {
+  border-left-color: var(--couleur-neutre);
+}
+
+.carte-livre-titre {
+  font-family: var(--font-titre);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--couleur-encre);
+  margin-bottom: 0.2rem;
+}
+
+.carte-livre-auteur {
+  font-size: 0.8rem;
+  color: var(--couleur-encre-douce);
+  margin-bottom: 0.7rem;
+}
+
+/* Badges de statut */
+.badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 500;
+  padding: 0.2rem 0.55rem;
+  border-radius: 4px;
+}
+
+.badge-disponible {
+  background-color: var(--couleur-succes-claire);
+  color: var(--couleur-succes-texte);
+}
+
+.badge-reserve {
+  background-color: var(--couleur-accent-claire);
+  color: var(--couleur-accent-texte);
+}
+
+.badge-indisponible {
+  background-color: var(--couleur-neutre-claire);
+  color: var(--couleur-neutre-texte);
+}
+
+.badge-retard {
+  background-color: var(--couleur-alerte-claire);
+  color: var(--couleur-alerte);
+}
+
+/* Cartes statistiques (dashboard) */
+.stat-carte {
+  background-color: var(--couleur-surface);
+  border: 0.5px solid var(--couleur-bordure);
+  border-radius: var(--rayon);
+  padding: 0.9rem;
+}
+
+.stat-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: var(--couleur-encre-douce);
+}
+
+.stat-valeur {
+  font-family: var(--font-donnees);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--couleur-encre);
+  margin-top: 0.25rem;
+}
+
+/* Formulaires */
+input, select, textarea {
+  font-family: var(--font-corps);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon);
+  padding: 0.6rem 0.8rem;
+  font-size: 0.9rem;
+  width: 100%;
+  background-color: var(--couleur-surface);
+  color: var(--couleur-encre);
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--couleur-primaire);
+}
+@media (max-width: 768px) {
+    .main-content {
+      padding: 1.2rem 1rem;
+    }
+  
+    .navbar {
+      flex-direction: column;
+      gap: 0.7rem;
+      padding: 0.8rem 1rem;
+    }
+  
+    .navbar-links {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.8rem;
+      font-size: 0.8rem;
+    }
+  
+    .grille-livres {
+      grid-template-columns: 1fr;
+    }
+  
+    .ligne-emprunt,
+    .ligne-reservation {
+      grid-template-columns: 1fr;
+      gap: 0.5rem;
+    }
+  
+    .grille-graphiques,
+    .grille-listes {
+      grid-template-columns: 1fr;
+    }
+  
+    .tableau-conteneur {
+      overflow-x: auto;
+    }
+  
+    .tableau {
+      min-width: 600px;
+    }
+  
+    .panneau-notifications {
+      width: 280px;
+      right: -60px;
+    }
+  
+    .barre-filtres {
+      flex-wrap: wrap;
+    }
+  
+    .entete {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.7rem;
+    }
+  
+    .grille-stats {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .grille-stats {
+      grid-template-columns: 1fr;
+    }
+  
+    .modal {
+      max-width: 100%;
+    }
+  
+    .ligne-champs {
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+  }

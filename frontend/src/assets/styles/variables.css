@@ -1,0 +1,28 @@
+:root {
+    --couleur-fond: #FAF8F3;
+    --couleur-surface: #FFFFFF;
+    --couleur-encre: #1F2937;
+    --couleur-encre-douce: #6B7280;
+    --couleur-primaire: #2C5F5D;
+    --couleur-primaire-sombre: #1E4442;
+    --couleur-primaire-claire: #E1F0EE;
+    --couleur-accent: #B8722E;
+    --couleur-accent-claire: #F3E4D3;
+    --couleur-accent-texte: #7A4A1F;
+    --couleur-succes: #3D7A4D;
+    --couleur-succes-claire: #E1F0EE;
+    --couleur-succes-texte: #1E4442;
+    --couleur-alerte: #B54A3E;
+    --couleur-alerte-claire: #F8E3E0;
+    --couleur-neutre: #9CA3AF;
+    --couleur-neutre-claire: #EEECE6;
+    --couleur-neutre-texte: #4B4A45;
+    --couleur-bordure: #E5DFD3;
+  
+    --font-titre: 'Fraunces', Georgia, serif;
+    --font-corps: 'Inter', Arial, sans-serif;
+    --font-donnees: 'IBM Plex Mono', 'Courier New', monospace;
+  
+    --rayon: 8px;
+    --rayon-carte: 12px;
+  }
